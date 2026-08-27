@@ -1,0 +1,38 @@
+.about {
+    text-align: center;
+    padding: 70px 15%;
+}
+
+.about h1 {
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+
+.team {
+    text-align: center;
+    padding: 50px 8%;
+}
+
+.team h2 {
+    margin-bottom: 35px;
+}
+
+.team-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.team-member {
+    width: 220px;
+    padding: 25px;
+    border-radius: 10px;
+}
